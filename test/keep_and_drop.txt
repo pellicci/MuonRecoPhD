@@ -1,0 +1,20 @@
+# this is a comment
+drop * # start with all
+keep Electron_pt
+keep Electron_eta
+keep Electron_phi
+keep Electron_mva*
+keep Muon_*
+keep Jet_pt
+keep Jet_eta
+keep Jet_phi
+keep Jet_mass
+keep Jet_jetId
+keep Jet_puId
+keep Jet_btagDeepB
+keep HLT_*Mu*
+keep HLT_*mu*
+keep PV_npvs*
+keep IsoTrack_*
+keep run*
+keep luminosityBlock*
